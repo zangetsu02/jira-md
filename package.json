@@ -1,7 +1,6 @@
 {
-  "name": "wxt-nuxt-ui-starter",
-  "author": "HugoRCD",
-  "description": "manifest.json description",
+  "name": "jira-md",
+  "description": "Web extension to convert between Jira wiki markup and Markdown.",
   "private": true,
   "version": "0.0.0",
   "type": "module",
